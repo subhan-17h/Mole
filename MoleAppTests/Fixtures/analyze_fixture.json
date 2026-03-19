@@ -1,0 +1,61 @@
+{
+  "path": "/Users/rowdy/Projects/mole",
+  "entries": [
+    {
+      "name": ".DS_Store",
+      "path": "/Users/rowdy/Projects/mole/.DS_Store",
+      "size": 6148,
+      "is_dir": false
+    },
+    {
+      "name": ".git",
+      "path": "/Users/rowdy/Projects/mole/.git",
+      "size": 472821583,
+      "is_dir": true
+    },
+    {
+      "name": ".gitmodules",
+      "path": "/Users/rowdy/Projects/mole/.gitmodules",
+      "size": 68,
+      "is_dir": false
+    },
+    {
+      "name": "AGENT.md",
+      "path": "/Users/rowdy/Projects/mole/AGENT.md",
+      "size": 13329,
+      "is_dir": false
+    },
+    {
+      "name": "MoleApp",
+      "path": "/Users/rowdy/Projects/mole/MoleApp",
+      "size": 54444,
+      "is_dir": true
+    },
+    {
+      "name": "MoleAppTests",
+      "path": "/Users/rowdy/Projects/mole/MoleAppTests",
+      "size": 701,
+      "is_dir": true
+    },
+    {
+      "name": "mockup",
+      "path": "/Users/rowdy/Projects/mole/mockup",
+      "size": 154884,
+      "is_dir": true
+    },
+    {
+      "name": "mole",
+      "path": "/Users/rowdy/Projects/mole/mole",
+      "size": 2067912,
+      "is_dir": true
+    },
+    {
+      "name": "project.yml",
+      "path": "/Users/rowdy/Projects/mole/project.yml",
+      "size": 1875,
+      "is_dir": false
+    }
+  ],
+  "total_size": 475120944,
+  "total_files": 242
+}

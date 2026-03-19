@@ -1,0 +1,629 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		008C9806DC6F4C2342979200 /* CommandExecutionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25D62EE9107AD027B0E7322 /* CommandExecutionViewModel.swift */; };
+		0482B3A19758F377AFE124E9 /* InstallerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C90666DFD5FF3E4E03DD99 /* InstallerView.swift */; };
+		06A4EB1D9CCACCBAB423848D /* CleanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5CC9E41CEF726A9FF8B10F /* CleanView.swift */; };
+		0766077FBC3592CB292CC1AC /* SystemStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4189F9FFDFAB63A686B6A8C6 /* SystemStatus.swift */; };
+		0A01BE83F80A6A9EF6474758 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7758653861C46114D1BEE81 /* ContentView.swift */; };
+		0F8B523256A5E1CA09F8DD96 /* MoleRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EBF6B4DD29008FAC51F924F /* MoleRunner.swift */; };
+		150B620855268B071FCDF52B /* SystemStatusDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B2CC3D82A7CF856B1C7D29 /* SystemStatusDecodingTests.swift */; };
+		242BE9A1D883BF7E61F0828A /* SetupRequiredView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE582209020141B89465924 /* SetupRequiredView.swift */; };
+		24E6CD387E1F8F4C671B06FF /* StatusViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77D4AEF17BFFEFFAC049A0E /* StatusViewModel.swift */; };
+		3B2839CC48D2783F6C2E70D9 /* TestHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2CF5E12AA15AF33852DF329 /* TestHelpers.swift */; };
+		464382A61F292EE3685618D0 /* PurgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B919221B1DDC5AD9A43CD62B /* PurgeView.swift */; };
+		54EE12514AF0C14D6AEE7224 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA5B396731B6A69E9A25FDE6 /* SidebarView.swift */; };
+		59BDFA094FA2C26552EA34D3 /* MoleBinaryLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1403CF946D45D72A98099D25 /* MoleBinaryLocator.swift */; };
+		5A228254AF40EF853B68FBFE /* InstalledApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6556CBEDEA40C095501C2F /* InstalledApp.swift */; };
+		5D2005199ABC3FCFA36DC88B /* UninstallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2B17EE710CF7FC9CA45B4D /* UninstallViewModel.swift */; };
+		6922B6E2EACAF9214C4A7120 /* DestructiveCommandSafetyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC85F7D95257F1B0A15866FB /* DestructiveCommandSafetyTests.swift */; };
+		7AE308851232B0DBB3E91BE5 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E282B5F665E85C867675F9F8 /* MenuBarView.swift */; };
+		7C92838ECCE809C88CEA21DB /* DiskEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E67B455BB001374A62056D0 /* DiskEntry.swift */; };
+		8FD39E57293CE258731E5B7A /* StatusViewModelPollingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC347F780A731C8356688B51 /* StatusViewModelPollingTests.swift */; };
+		9266FEAAE1860903D4298302 /* MoleTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E9059B83174D004C272F777 /* MoleTheme.swift */; };
+		98466D292901C1179EA69D13 /* UninstallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4904BCB7C2B90B32303D6DD1 /* UninstallView.swift */; };
+		A9485C353458EAC1D26EF60D /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466DCDDB3A9B931DABA2C268 /* NavigationItem.swift */; };
+		AD8F10CB3D029F7588A0194A /* MoleAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85EE654F4A916B538B7253DA /* MoleAppApp.swift */; };
+		AEE987D73C14D141E76A7C37 /* AnalyzeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99C4128EB5689D2412505C95 /* AnalyzeViewModel.swift */; };
+		D0000DB7F5D314005360C5D7 /* StatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14363CB1FFA5704F0B7DE434 /* StatusView.swift */; };
+		D0DFD7288A9B828AAD5944E3 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 666543538D6915ABF4C56C71 /* AppViewModel.swift */; };
+		D14CD0CEDDCF8F55C5BDB3A2 /* AnalyzeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F05273C124BFF57C51A2A409 /* AnalyzeView.swift */; };
+		D5354DD7A07BA21E36CFDB52 /* analyze_fixture.json in Resources */ = {isa = PBXBuildFile; fileRef = 575F773ECF739A42556A045F /* analyze_fixture.json */; };
+		DE11B5F192EE3CF0AB98B26D /* status_fixture.json in Resources */ = {isa = PBXBuildFile; fileRef = F34FCE9FD3AB35C3DE16AB5D /* status_fixture.json */; };
+		EC548D6C7BD6DB2154A71B69 /* CommandExecutionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 507B08CF81CE3E9189B7B282 /* CommandExecutionView.swift */; };
+		ECFE5FDA1C77F28EF3E2E80E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 66E764CA3900270B45BC8AE3 /* Assets.xcassets */; };
+		F3CD7107ED1BCD5B46EC92D4 /* OptimizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDFEB1506C58A0B7EE99F994 /* OptimizeView.swift */; };
+		F521E52053DBB50A6118D8E3 /* CommandState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDCEC618EDAB7F5B1CC1E72 /* CommandState.swift */; };
+		F8E8FAC7DF393EC55A12B552 /* MoleBinaryLocatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B42BDD331E211DA8B815A6 /* MoleBinaryLocatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B27520757C43111F77459700 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1F90591F26DEA49AA5D00FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6547306BAB809F7DA58927C8;
+			remoteInfo = MoleApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1403CF946D45D72A98099D25 /* MoleBinaryLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleBinaryLocator.swift; sourceTree = "<group>"; };
+		14363CB1FFA5704F0B7DE434 /* StatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusView.swift; sourceTree = "<group>"; };
+		25B9BD4F1D0C7DAA46A2CD8E /* MoleAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoleAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B2B17EE710CF7FC9CA45B4D /* UninstallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallViewModel.swift; sourceTree = "<group>"; };
+		3E9059B83174D004C272F777 /* MoleTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleTheme.swift; sourceTree = "<group>"; };
+		3FDCEC618EDAB7F5B1CC1E72 /* CommandState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandState.swift; sourceTree = "<group>"; };
+		4189F9FFDFAB63A686B6A8C6 /* SystemStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemStatus.swift; sourceTree = "<group>"; };
+		44B42BDD331E211DA8B815A6 /* MoleBinaryLocatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleBinaryLocatorTests.swift; sourceTree = "<group>"; };
+		466DCDDB3A9B931DABA2C268 /* NavigationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationItem.swift; sourceTree = "<group>"; };
+		4904BCB7C2B90B32303D6DD1 /* UninstallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallView.swift; sourceTree = "<group>"; };
+		4B6556CBEDEA40C095501C2F /* InstalledApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstalledApp.swift; sourceTree = "<group>"; };
+		4E67B455BB001374A62056D0 /* DiskEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskEntry.swift; sourceTree = "<group>"; };
+		507B08CF81CE3E9189B7B282 /* CommandExecutionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandExecutionView.swift; sourceTree = "<group>"; };
+		575F773ECF739A42556A045F /* analyze_fixture.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = analyze_fixture.json; sourceTree = "<group>"; };
+		666543538D6915ABF4C56C71 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		66E764CA3900270B45BC8AE3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6EBF6B4DD29008FAC51F924F /* MoleRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleRunner.swift; sourceTree = "<group>"; };
+		7EF2411878CDF4E6ABF39A7E /* MoleApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MoleApp.entitlements; sourceTree = "<group>"; };
+		85EE654F4A916B538B7253DA /* MoleAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleAppApp.swift; sourceTree = "<group>"; };
+		87C90666DFD5FF3E4E03DD99 /* InstallerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallerView.swift; sourceTree = "<group>"; };
+		99C4128EB5689D2412505C95 /* AnalyzeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzeViewModel.swift; sourceTree = "<group>"; };
+		9C5CC9E41CEF726A9FF8B10F /* CleanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanView.swift; sourceTree = "<group>"; };
+		A24352C3B7A29F2E92F8808F /* MoleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A6B2CC3D82A7CF856B1C7D29 /* SystemStatusDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemStatusDecodingTests.swift; sourceTree = "<group>"; };
+		ABE582209020141B89465924 /* SetupRequiredView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupRequiredView.swift; sourceTree = "<group>"; };
+		B7758653861C46114D1BEE81 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B919221B1DDC5AD9A43CD62B /* PurgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurgeView.swift; sourceTree = "<group>"; };
+		BC347F780A731C8356688B51 /* StatusViewModelPollingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusViewModelPollingTests.swift; sourceTree = "<group>"; };
+		BC85F7D95257F1B0A15866FB /* DestructiveCommandSafetyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestructiveCommandSafetyTests.swift; sourceTree = "<group>"; };
+		C25D62EE9107AD027B0E7322 /* CommandExecutionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandExecutionViewModel.swift; sourceTree = "<group>"; };
+		D2CF5E12AA15AF33852DF329 /* TestHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestHelpers.swift; sourceTree = "<group>"; };
+		DA5B396731B6A69E9A25FDE6 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		DDE68E738D6002913F56E8BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E282B5F665E85C867675F9F8 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		EDFEB1506C58A0B7EE99F994 /* OptimizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptimizeView.swift; sourceTree = "<group>"; };
+		F05273C124BFF57C51A2A409 /* AnalyzeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzeView.swift; sourceTree = "<group>"; };
+		F34FCE9FD3AB35C3DE16AB5D /* status_fixture.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = status_fixture.json; sourceTree = "<group>"; };
+		F77D4AEF17BFFEFFAC049A0E /* StatusViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		069307623BFBC13CB84D8CC7 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				575F773ECF739A42556A045F /* analyze_fixture.json */,
+				F34FCE9FD3AB35C3DE16AB5D /* status_fixture.json */,
+			);
+			name = Fixtures;
+			path = MoleAppTests/Fixtures;
+			sourceTree = "<group>";
+		};
+		150C52928363716D754402FB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3FDCEC618EDAB7F5B1CC1E72 /* CommandState.swift */,
+				4E67B455BB001374A62056D0 /* DiskEntry.swift */,
+				4B6556CBEDEA40C095501C2F /* InstalledApp.swift */,
+				466DCDDB3A9B931DABA2C268 /* NavigationItem.swift */,
+				4189F9FFDFAB63A686B6A8C6 /* SystemStatus.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1F5DD425A299DA7E8EFA378B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				66E764CA3900270B45BC8AE3 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3E41852940FC302A96FCBB63 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				99C4128EB5689D2412505C95 /* AnalyzeViewModel.swift */,
+				666543538D6915ABF4C56C71 /* AppViewModel.swift */,
+				C25D62EE9107AD027B0E7322 /* CommandExecutionViewModel.swift */,
+				F77D4AEF17BFFEFFAC049A0E /* StatusViewModel.swift */,
+				3B2B17EE710CF7FC9CA45B4D /* UninstallViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5161D08A386FEC0A5A6D7CB4 = {
+			isa = PBXGroup;
+			children = (
+				069307623BFBC13CB84D8CC7 /* Fixtures */,
+				B91F10A93285DE90E86F9B89 /* MoleApp */,
+				EB9352A211945765E162B4CD /* MoleAppTests */,
+				FA6A452C344DF71F20BE1081 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		68C0EE19D4588B684355A877 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F05273C124BFF57C51A2A409 /* AnalyzeView.swift */,
+				9C5CC9E41CEF726A9FF8B10F /* CleanView.swift */,
+				507B08CF81CE3E9189B7B282 /* CommandExecutionView.swift */,
+				87C90666DFD5FF3E4E03DD99 /* InstallerView.swift */,
+				E282B5F665E85C867675F9F8 /* MenuBarView.swift */,
+				EDFEB1506C58A0B7EE99F994 /* OptimizeView.swift */,
+				B919221B1DDC5AD9A43CD62B /* PurgeView.swift */,
+				ABE582209020141B89465924 /* SetupRequiredView.swift */,
+				DA5B396731B6A69E9A25FDE6 /* SidebarView.swift */,
+				14363CB1FFA5704F0B7DE434 /* StatusView.swift */,
+				4904BCB7C2B90B32303D6DD1 /* UninstallView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6EAA0B46631BCAE1201D2555 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1403CF946D45D72A98099D25 /* MoleBinaryLocator.swift */,
+				6EBF6B4DD29008FAC51F924F /* MoleRunner.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B91F10A93285DE90E86F9B89 /* MoleApp */ = {
+			isa = PBXGroup;
+			children = (
+				B7758653861C46114D1BEE81 /* ContentView.swift */,
+				7EF2411878CDF4E6ABF39A7E /* MoleApp.entitlements */,
+				85EE654F4A916B538B7253DA /* MoleAppApp.swift */,
+				3E9059B83174D004C272F777 /* MoleTheme.swift */,
+				150C52928363716D754402FB /* Models */,
+				1F5DD425A299DA7E8EFA378B /* Resources */,
+				6EAA0B46631BCAE1201D2555 /* Services */,
+				3E41852940FC302A96FCBB63 /* ViewModels */,
+				68C0EE19D4588B684355A877 /* Views */,
+			);
+			path = MoleApp;
+			sourceTree = "<group>";
+		};
+		EB9352A211945765E162B4CD /* MoleAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				BC85F7D95257F1B0A15866FB /* DestructiveCommandSafetyTests.swift */,
+				DDE68E738D6002913F56E8BB /* Info.plist */,
+				44B42BDD331E211DA8B815A6 /* MoleBinaryLocatorTests.swift */,
+				BC347F780A731C8356688B51 /* StatusViewModelPollingTests.swift */,
+				A6B2CC3D82A7CF856B1C7D29 /* SystemStatusDecodingTests.swift */,
+				D2CF5E12AA15AF33852DF329 /* TestHelpers.swift */,
+			);
+			path = MoleAppTests;
+			sourceTree = "<group>";
+		};
+		FA6A452C344DF71F20BE1081 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A24352C3B7A29F2E92F8808F /* MoleApp.app */,
+				25B9BD4F1D0C7DAA46A2CD8E /* MoleAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6547306BAB809F7DA58927C8 /* MoleApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69F53571EF507A64687B556E /* Build configuration list for PBXNativeTarget "MoleApp" */;
+			buildPhases = (
+				205D1DE0239573897728BE50 /* Build and Bundle mo */,
+				9734F0D7B04CBC13CFA9C73B /* Sources */,
+				D8D0BB42CD53A2391D66ACF2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoleApp;
+			packageProductDependencies = (
+			);
+			productName = MoleApp;
+			productReference = A24352C3B7A29F2E92F8808F /* MoleApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AE381AD623B1D320009B49D9 /* MoleAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5ECF21387D68E6A9EEA9A3AA /* Build configuration list for PBXNativeTarget "MoleAppTests" */;
+			buildPhases = (
+				26E0BE6649B8A27B3888B26B /* Sources */,
+				CA3F6BFA3E75C36460056D3F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A801B95856B33861AABBD76 /* PBXTargetDependency */,
+			);
+			name = MoleAppTests;
+			packageProductDependencies = (
+			);
+			productName = MoleAppTests;
+			productReference = 25B9BD4F1D0C7DAA46A2CD8E /* MoleAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1F90591F26DEA49AA5D00FC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6547306BAB809F7DA58927C8 = {
+						ProvisioningStyle = Automatic;
+					};
+					AE381AD623B1D320009B49D9 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 09849C0A0AC4C277D689DD1F /* Build configuration list for PBXProject "MoleApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5161D08A386FEC0A5A6D7CB4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FA6A452C344DF71F20BE1081 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6547306BAB809F7DA58927C8 /* MoleApp */,
+				AE381AD623B1D320009B49D9 /* MoleAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA3F6BFA3E75C36460056D3F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5354DD7A07BA21E36CFDB52 /* analyze_fixture.json in Resources */,
+				DE11B5F192EE3CF0AB98B26D /* status_fixture.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8D0BB42CD53A2391D66ACF2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECFE5FDA1C77F28EF3E2E80E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		205D1DE0239573897728BE50 /* Build and Bundle mo */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build and Bundle mo";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "set -euo pipefail\ncd \"${SRCROOT}/mole\"\n\ndestination=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app/Contents/MacOS/mo\"\nmkdir -p \"$(dirname \"$destination\")\" || true\nif [[ -e \"$destination\" ]]; then\n  chmod u+w \"$destination\" >/dev/null 2>&1 || true\n  rm -f \"$destination\" >/dev/null 2>&1 || true\nfi\n\nbundle_binary() {\n  local source_path=\"$1\"\n  if ! file \"$source_path\" | grep -q \"Mach-O\"; then\n    echo \"warning: $source_path is not a Mach-O binary; skipping bundle copy.\"\n    return 1\n  fi\n  if cp \"$source_path\" \"$destination\" 2>/dev/null; then\n    chmod +x \"$destination\" || true\n    if command -v codesign >/dev/null 2>&1; then\n      codesign --force --sign - --timestamp=none \"$destination\" >/dev/null 2>&1 || true\n    fi\n    return 0\n  fi\n  echo \"warning: failed to copy $source_path to $destination\"\n  return 1\n}\n\nif bash install.sh; then\n  if [[ -x ./bin/mo ]]; then\n    bundle_binary ./bin/mo && exit 0\n  fi\nfi\n\nfor candidate in mo mole; do\n  if command -v \"$candidate\" >/dev/null 2>&1; then\n    bundle_binary \"$(command -v \"$candidate\")\" && exit 0\n  fi\ndone\n\necho \"warning: failed to bundle mo binary; app will rely on Homebrew fallback at runtime.\"\nexit 0\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26E0BE6649B8A27B3888B26B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6922B6E2EACAF9214C4A7120 /* DestructiveCommandSafetyTests.swift in Sources */,
+				F8E8FAC7DF393EC55A12B552 /* MoleBinaryLocatorTests.swift in Sources */,
+				8FD39E57293CE258731E5B7A /* StatusViewModelPollingTests.swift in Sources */,
+				150B620855268B071FCDF52B /* SystemStatusDecodingTests.swift in Sources */,
+				3B2839CC48D2783F6C2E70D9 /* TestHelpers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9734F0D7B04CBC13CFA9C73B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D14CD0CEDDCF8F55C5BDB3A2 /* AnalyzeView.swift in Sources */,
+				AEE987D73C14D141E76A7C37 /* AnalyzeViewModel.swift in Sources */,
+				D0DFD7288A9B828AAD5944E3 /* AppViewModel.swift in Sources */,
+				06A4EB1D9CCACCBAB423848D /* CleanView.swift in Sources */,
+				EC548D6C7BD6DB2154A71B69 /* CommandExecutionView.swift in Sources */,
+				008C9806DC6F4C2342979200 /* CommandExecutionViewModel.swift in Sources */,
+				F521E52053DBB50A6118D8E3 /* CommandState.swift in Sources */,
+				0A01BE83F80A6A9EF6474758 /* ContentView.swift in Sources */,
+				7C92838ECCE809C88CEA21DB /* DiskEntry.swift in Sources */,
+				5A228254AF40EF853B68FBFE /* InstalledApp.swift in Sources */,
+				0482B3A19758F377AFE124E9 /* InstallerView.swift in Sources */,
+				7AE308851232B0DBB3E91BE5 /* MenuBarView.swift in Sources */,
+				AD8F10CB3D029F7588A0194A /* MoleAppApp.swift in Sources */,
+				59BDFA094FA2C26552EA34D3 /* MoleBinaryLocator.swift in Sources */,
+				0F8B523256A5E1CA09F8DD96 /* MoleRunner.swift in Sources */,
+				9266FEAAE1860903D4298302 /* MoleTheme.swift in Sources */,
+				A9485C353458EAC1D26EF60D /* NavigationItem.swift in Sources */,
+				F3CD7107ED1BCD5B46EC92D4 /* OptimizeView.swift in Sources */,
+				464382A61F292EE3685618D0 /* PurgeView.swift in Sources */,
+				242BE9A1D883BF7E61F0828A /* SetupRequiredView.swift in Sources */,
+				54EE12514AF0C14D6AEE7224 /* SidebarView.swift in Sources */,
+				D0000DB7F5D314005360C5D7 /* StatusView.swift in Sources */,
+				24E6CD387E1F8F4C671B06FF /* StatusViewModel.swift in Sources */,
+				0766077FBC3592CB292CC1AC /* SystemStatus.swift in Sources */,
+				98466D292901C1179EA69D13 /* UninstallView.swift in Sources */,
+				5D2005199ABC3FCFA36DC88B /* UninstallViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A801B95856B33861AABBD76 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6547306BAB809F7DA58927C8 /* MoleApp */;
+			targetProxy = B27520757C43111F77459700 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0912C4A23363EE9B727DA6BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.1;
+			};
+			name = Release;
+		};
+		2008A9DA79B2241ABFEB77CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MoleApp/MoleApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoleApp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSMinimumSystemVersion = 13.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright (c) 2026";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.subhan17h.MoleApp;
+				PRODUCT_NAME = MoleApp;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		610A093CA32614FCB51787FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MoleApp/MoleApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MoleApp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSMinimumSystemVersion = 13.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright (c) 2026";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.subhan17h.MoleApp;
+				PRODUCT_NAME = MoleApp;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A6A72E3FE81E4998DD720F01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = MoleAppTests/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoleAppTests;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.subhan17h.MoleAppTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoleApp.app/Contents/MacOS/MoleApp";
+			};
+			name = Release;
+		};
+		AD578917EF47D88958F696C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.1;
+			};
+			name = Debug;
+		};
+		BFBBEF8A5AE9DB19511811B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = MoleAppTests/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoleAppTests;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.subhan17h.MoleAppTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoleApp.app/Contents/MacOS/MoleApp";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09849C0A0AC4C277D689DD1F /* Build configuration list for PBXProject "MoleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD578917EF47D88958F696C8 /* Debug */,
+				0912C4A23363EE9B727DA6BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5ECF21387D68E6A9EEA9A3AA /* Build configuration list for PBXNativeTarget "MoleAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFBBEF8A5AE9DB19511811B1 /* Debug */,
+				A6A72E3FE81E4998DD720F01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69F53571EF507A64687B556E /* Build configuration list for PBXNativeTarget "MoleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				610A093CA32614FCB51787FE /* Debug */,
+				2008A9DA79B2241ABFEB77CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1F90591F26DEA49AA5D00FC /* Project object */;
+}

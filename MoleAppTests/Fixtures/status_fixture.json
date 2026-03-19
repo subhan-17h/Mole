@@ -1,0 +1,23 @@
+{
+  "host": "MacBook-Pro.local",
+  "health_score": 92,
+  "cpu": {
+    "usage": 43.5,
+    "logical_cpu": 12,
+    "load": [0.81, 0.95, 1.02]
+  },
+  "memory": {
+    "total": 34359738368,
+    "used": 15728640000,
+    "used_percent": 45.8
+  },
+  "disks": [
+    {
+      "path": "/",
+      "total": 512110190592,
+      "used": 303667609600,
+      "free": 208442580992
+    }
+  ],
+  "uptime": "3 days, 4 hours"
+}

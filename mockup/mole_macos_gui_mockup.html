@@ -1,0 +1,178 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  .app{display:flex;height:580px;font-family:'DM Sans',sans-serif;background:#1a1a1a;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);}
+  .titlebar{position:absolute;top:0;left:0;right:0;height:36px;display:flex;align-items:center;padding:0 14px;gap:7px;z-index:10;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .dot.r{background:#ff5f57;} .dot.y{background:#ffbd2e;} .dot.g{background:#28c840;}
+  .sidebar{width:200px;background:#111;display:flex;flex-direction:column;padding-top:44px;flex-shrink:0;border-right:1px solid rgba(255,255,255,0.06);}
+  .nav-section{padding:0 10px;margin-bottom:4px;}
+  .nav-label{font-size:10px;font-weight:600;color:rgba(255,255,255,0.25);letter-spacing:0.08em;text-transform:uppercase;padding:8px 10px 4px;}
+  .nav-item{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;cursor:pointer;transition:background 0.15s;color:rgba(255,255,255,0.45);font-size:13px;font-weight:400;}
+  .nav-item:hover{background:rgba(255,255,255,0.06);}
+  .nav-item.active{background:rgba(99,179,100,0.15);color:#7dd87e;}
+  .nav-icon{width:20px;height:20px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;}
+  .nav-item.active .nav-icon{background:rgba(125,216,126,0.2);}
+  .sidebar-footer{margin-top:auto;padding:12px;border-top:1px solid rgba(255,255,255,0.06);}
+  .health-pill{background:rgba(125,216,126,0.1);border:1px solid rgba(125,216,126,0.2);border-radius:20px;padding:5px 12px;display:flex;align-items:center;gap:6px;font-size:12px;color:#7dd87e;}
+  .health-dot{width:6px;height:6px;border-radius:50%;background:#7dd87e;box-shadow:0 0 6px #7dd87e;}
+  .main{flex:1;display:flex;flex-direction:column;overflow:hidden;background:#161616;}
+  .topbar{height:52px;display:flex;align-items:center;padding:0 24px;padding-top:36px;border-bottom:1px solid rgba(255,255,255,0.06);}
+  .page-title{font-size:15px;font-weight:500;color:rgba(255,255,255,0.85);}
+  .content{flex:1;overflow:auto;padding:20px 24px;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;}
+  .stat-card{background:#1e1e1e;border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:14px 16px;}
+  .stat-label{font-size:11px;color:rgba(255,255,255,0.3);font-weight:500;letter-spacing:0.04em;text-transform:uppercase;margin-bottom:8px;}
+  .stat-val{font-size:22px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'DM Mono',monospace;line-height:1;}
+  .stat-sub{font-size:11px;color:rgba(255,255,255,0.25);margin-top:5px;}
+  .bar-track{height:3px;background:rgba(255,255,255,0.08);border-radius:2px;margin-top:10px;overflow:hidden;}
+  .bar-fill{height:100%;border-radius:2px;}
+  .green{background:#7dd87e;} .amber{background:#f5a623;} .blue{background:#4d9fff;} .coral{background:#ff7060;}
+  .section-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .card{background:#1e1e1e;border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:16px;}
+  .card-title{font-size:12px;font-weight:600;color:rgba(255,255,255,0.35);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:14px;}
+  .process-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  .proc-name{font-size:13px;color:rgba(255,255,255,0.7);flex:1;}
+  .proc-bar-track{flex:1.5;height:3px;background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden;}
+  .proc-pct{font-size:11px;font-family:'DM Mono',monospace;color:rgba(255,255,255,0.35);min-width:34px;text-align:right;}
+  .disk-ring-wrap{display:flex;align-items:center;gap:20px;}
+  .ring-legend{flex:1;display:flex;flex-direction:column;gap:9px;}
+  .legend-row{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,0.55);}
+  .legend-dot{width:8px;height:8px;border-radius:2px;flex-shrink:0;}
+  .legend-size{font-family:'DM Mono',monospace;margin-left:auto;color:rgba(255,255,255,0.35);}
+  .run-btn{display:flex;align-items:center;gap:8px;margin-top:16px;background:rgba(125,216,126,0.1);border:1px solid rgba(125,216,126,0.25);color:#7dd87e;font-size:12px;font-weight:500;padding:7px 14px;border-radius:8px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:background 0.15s;}
+  .run-btn:hover{background:rgba(125,216,126,0.18);}
+  svg.ring{overflow:visible;}
+</style>
+
+<div class="app" style="position:relative;">
+  <div class="titlebar">
+    <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+    <span style="margin-left:auto;margin-right:auto;font-size:12px;color:rgba(255,255,255,0.2);font-family:'DM Sans',sans-serif;">Mole</span>
+  </div>
+
+  <div class="sidebar">
+    <div class="nav-section">
+      <div class="nav-label">Overview</div>
+      <div class="nav-item active">
+        <div class="nav-icon">⚡</div> Status
+      </div>
+    </div>
+    <div class="nav-section">
+      <div class="nav-label">Clean</div>
+      <div class="nav-item">
+        <div class="nav-icon">🧹</div> Deep Clean
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">📦</div> Uninstall Apps
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">🗂</div> Project Purge
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">💿</div> Installers
+      </div>
+    </div>
+    <div class="nav-section">
+      <div class="nav-label">System</div>
+      <div class="nav-item">
+        <div class="nav-icon">🔧</div> Optimize
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">🗺</div> Disk Analyzer
+      </div>
+    </div>
+    <div class="sidebar-footer">
+      <div class="health-pill">
+        <div class="health-dot"></div>
+        Health · 92
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <span class="page-title">System Status</span>
+      <span style="margin-left:auto;font-size:11px;color:rgba(255,255,255,0.2);font-family:'DM Mono',monospace;">MacBook Pro · M4 Pro · 32GB</span>
+    </div>
+    <div class="content">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">CPU</div>
+          <div class="stat-val">45<span style="font-size:13px;color:rgba(255,255,255,0.3)">%</span></div>
+          <div class="stat-sub">8 cores · load 0.82</div>
+          <div class="bar-track"><div class="bar-fill green" style="width:45%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Memory</div>
+          <div class="stat-val">14.2<span style="font-size:13px;color:rgba(255,255,255,0.3)"> GB</span></div>
+          <div class="stat-sub">of 24 GB used</div>
+          <div class="bar-track"><div class="bar-fill blue" style="width:58%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Disk</div>
+          <div class="stat-val">67<span style="font-size:13px;color:rgba(255,255,255,0.3)">%</span></div>
+          <div class="stat-sub">156 GB free</div>
+          <div class="bar-track"><div class="bar-fill amber" style="width:67%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Temp</div>
+          <div class="stat-val">58<span style="font-size:13px;color:rgba(255,255,255,0.3)">°C</span></div>
+          <div class="stat-sub">1200 RPM · Normal</div>
+          <div class="bar-track"><div class="bar-fill green" style="width:40%"></div></div>
+        </div>
+      </div>
+
+      <div class="section-row">
+        <div class="card">
+          <div class="card-title">Top Processes</div>
+          <div class="process-row">
+            <span class="proc-name">VS Code</span>
+            <div class="proc-bar-track"><div class="bar-fill green" style="height:100%;width:42%"></div></div>
+            <span class="proc-pct">42.1%</span>
+          </div>
+          <div class="process-row">
+            <span class="proc-name">Chrome</span>
+            <div class="proc-bar-track"><div class="bar-fill blue" style="height:100%;width:28%"></div></div>
+            <span class="proc-pct">28.3%</span>
+          </div>
+          <div class="process-row">
+            <span class="proc-name">Terminal</span>
+            <div class="proc-bar-track"><div class="bar-fill amber" style="height:100%;width:12%"></div></div>
+            <span class="proc-pct">12.5%</span>
+          </div>
+          <div class="process-row">
+            <span class="proc-name">Slack</span>
+            <div class="proc-bar-track"><div class="bar-fill coral" style="height:100%;width:9%"></div></div>
+            <span class="proc-pct">9.2%</span>
+          </div>
+          <button class="run-btn">Run Deep Clean</button>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Disk Breakdown</div>
+          <div class="disk-ring-wrap">
+            <svg class="ring" width="100" height="100" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="14"/>
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#7dd87e" stroke-width="14"
+                stroke-dasharray="100 139" stroke-dashoffset="35" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#4d9fff" stroke-width="14"
+                stroke-dasharray="50 189" stroke-dashoffset="-65" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#f5a623" stroke-width="14"
+                stroke-dasharray="25 214" stroke-dashoffset="-115" stroke-linecap="round"/>
+              <text x="50" y="48" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-size="13" font-family="DM Mono" font-weight="500">67%</text>
+              <text x="50" y="60" text-anchor="middle" fill="rgba(255,255,255,0.25)" font-size="8" font-family="DM Sans">used</text>
+            </svg>
+            <div class="ring-legend">
+              <div class="legend-row"><div class="legend-dot" style="background:#7dd87e"></div>Apps & System<span class="legend-size">103 GB</span></div>
+              <div class="legend-row"><div class="legend-dot" style="background:#4d9fff"></div>Documents<span class="legend-size">52 GB</span></div>
+              <div class="legend-row"><div class="legend-dot" style="background:#f5a623"></div>Caches & Logs<span class="legend-size">25 GB</span></div>
+              <div class="legend-row"><div class="legend-dot" style="background:rgba(255,255,255,0.12)"></div>Free<span class="legend-size">156 GB</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

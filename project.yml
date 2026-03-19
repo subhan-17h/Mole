@@ -1,0 +1,108 @@
+name: MoleApp
+options:
+  minimumXcodeGenVersion: 2.38.0
+  defaultConfig: Debug
+  deploymentTarget:
+    macOS: '13.0'
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    MACOSX_DEPLOYMENT_TARGET: '13.0'
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+targets:
+  MoleApp:
+    type: application
+    platform: macOS
+    deploymentTarget: '13.0'
+    sources:
+      - path: MoleApp
+        excludes:
+          - "**/*.md"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.subhan17h.MoleApp
+        PRODUCT_NAME: MoleApp
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MoleApp
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSHumanReadableCopyright: Copyright (c) 2026
+        INFOPLIST_KEY_LSMinimumSystemVersion: '13.0'
+        CODE_SIGN_ENTITLEMENTS: MoleApp/MoleApp.entitlements
+    preBuildScripts:
+      - name: Build and Bundle mo
+        shell: /bin/bash
+        script: |
+          set -euo pipefail
+          cd "${SRCROOT}/mole"
+
+          destination="${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app/Contents/MacOS/mo"
+          mkdir -p "$(dirname "$destination")" || true
+          if [[ -e "$destination" ]]; then
+            chmod u+w "$destination" >/dev/null 2>&1 || true
+            rm -f "$destination" >/dev/null 2>&1 || true
+          fi
+
+          bundle_binary() {
+            local source_path="$1"
+            if ! file "$source_path" | grep -q "Mach-O"; then
+              echo "warning: $source_path is not a Mach-O binary; skipping bundle copy."
+              return 1
+            fi
+            if cp "$source_path" "$destination" 2>/dev/null; then
+              chmod +x "$destination" || true
+              if command -v codesign >/dev/null 2>&1; then
+                codesign --force --sign - --timestamp=none "$destination" >/dev/null 2>&1 || true
+              fi
+              return 0
+            fi
+            echo "warning: failed to copy $source_path to $destination"
+            return 1
+          }
+
+          if bash install.sh; then
+            if [[ -x ./bin/mo ]]; then
+              bundle_binary ./bin/mo && exit 0
+            fi
+          fi
+
+          for candidate in mo mole; do
+            if command -v "$candidate" >/dev/null 2>&1; then
+              bundle_binary "$(command -v "$candidate")" && exit 0
+            fi
+          done
+
+          echo "warning: failed to bundle mo binary; app will rely on Homebrew fallback at runtime."
+          exit 0
+  MoleAppTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: '13.0'
+    sources:
+      - path: MoleAppTests
+        excludes:
+          - Fixtures/*.json
+      - path: MoleAppTests/Fixtures
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.subhan17h.MoleAppTests
+        INFOPLIST_KEY_CFBundleDisplayName: MoleAppTests
+    dependencies:
+      - target: MoleApp
+    info:
+      path: MoleAppTests/Info.plist
+      properties:
+        CFBundleShortVersionString: 1.0
+        CFBundleVersion: 1
+        NSPrincipalClass: XCTestCase
+schemes:
+  MoleApp:
+    build:
+      targets:
+        MoleApp: all
+        MoleAppTests: [test]
+    test:
+      gatherCoverageData: true
+      targets:
+        - MoleAppTests
